@@ -1,0 +1,20 @@
+{
+  "name": "apiforge",
+  "version": "1.0.0",
+  "description": "AI-Powered REST API Builder Platform - Resume Project",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.3",
+    "react": "^18",
+    "react-dom": "^18",
+    "groq-sdk": "^0.3.3"
+  },
+  "devDependencies": {
+    "eslint": "^8",
+    "eslint-config-next": "14.2.3"
+  }
+}
