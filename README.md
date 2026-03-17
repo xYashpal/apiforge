@@ -1,110 +1,108 @@
-# ⚡ APIForge — AI-Powered REST API Builder
+<div align="center">
 
-> Describe any API in plain English → Get endpoints, DB schema, sample JSON & Express backend instantly.
-> Built with **Next.js** + **Groq AI** (LLaMA 3 70B) — 100% free to run and deploy.
+#  APIForge
+
+### AI-Powered REST API Builder Platform
+
+**Describe any API in plain English. Get production-ready code in seconds.**
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-5b21b6?style=for-the-badge)](https://your-app.vercel.app)
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js)](https://nextjs.org)
+[![Groq AI](https://img.shields.io/badge/Groq-LLaMA%203.3-orange?style=for-the-badge)](https://groq.com)
+[![Vercel](https://img.shields.io/badge/Deployed-Vercel-000?style=for-the-badge&logo=vercel)](https://vercel.com)
+
+</div>
 
 ---
 
-## 🚀 Live Demo
-Deploy to Vercel in 2 minutes (see below).
+## What is APIForge?
+
+APIForge eliminates the hours developers waste planning and writing boilerplate API code at the start of every project. Type a single sentence — get a complete, production-ready backend specification instantly.
+
+> *"Create API for hospital with patients, doctors and appointments"*
+> → Full REST API in 4 seconds.
 
 ---
 
-## 🛠 Tech Stack
+## Features
+
+| Output | What you get |
+|--------|-------------|
+| **REST Endpoints** | 6–8 fully designed routes with methods, paths, request & response bodies |
+| **Database Schema** | Complete SQL CREATE TABLE statements with proper foreign keys |
+| **Sample JSON** | Realistic payload data ready for immediate testing |
+| **Backend Code** | Complete Express.js app with routes, middleware and CRUD handlers |
+
+- Natural language → production-ready API in seconds
+- Collapsible endpoint explorer with method badges (GET / POST / PUT / DELETE)
+- One-click copy for all generated code
+- Dark theme UI with generation history
+- Serverless architecture — scales automatically
+
+---
+
+## Tech Stack
+
 | Layer | Technology |
 |-------|-----------|
 | Frontend | Next.js 14 + React |
 | Backend | Next.js API Routes (serverless) |
-| AI Model | LLaMA 3 70B via Groq API |
-| Deploy | Vercel (free tier) |
+| AI Model | LLaMA 3.3 70B via Groq API |
+| Deployment | Vercel |
 
 ---
 
-## ⚙️ Local Setup
+## Architecture
 
-### Step 1 — Get your FREE Groq API Key
-1. Go to [https://console.groq.com](https://console.groq.com)
-2. Sign up (free, no credit card)
-3. Go to **API Keys** → **Create API Key**
-4. Copy the key
+```
+Browser  →  Next.js Frontend  →  /api/generate (server-side)  →  Groq AI
+                ↑                                                      ↓
+           Renders 4 tabs  ←──────────── Parsed JSON response ←───────┘
+```
 
-### Step 2 — Clone & Install
+The AI call happens entirely server-side — the API key is never exposed to the browser.
+
+---
+
+## Local Setup
+
 ```bash
 git clone https://github.com/YOUR_USERNAME/apiforge.git
 cd apiforge
 npm install
 ```
 
-### Step 3 — Add your API Key
-Create a `.env.local` file in the root:
+Create `.env.local`:
 ```
-GROQ_API_KEY=gsk_your_key_here
+GROQ_API_KEY=your_key_from_console.groq.com
 ```
 
-### Step 4 — Run locally
 ```bash
 npm run dev
-```
-Open [http://localhost:3000](http://localhost:3000)
-
----
-
-## 🌐 Deploy to Vercel (Free)
-
-### Option A — Vercel CLI
-```bash
-npm i -g vercel
-vercel
-# Follow prompts, then add env variable:
-vercel env add GROQ_API_KEY
+# Open http://localhost:3000
 ```
 
-### Option B — Vercel Dashboard
-1. Push your code to GitHub
-2. Go to [vercel.com](https://vercel.com) → **New Project** → Import your repo
-3. In **Environment Variables**, add:
-   - Key: `GROQ_API_KEY`
-   - Value: your Groq key
-4. Click **Deploy** ✅
-
 ---
 
-## ✨ Features
-- **Natural language → REST API** in seconds
-- **6-8 endpoints** with full CRUD coverage
-- **SQL database schema** with foreign keys
-- **Sample JSON** with realistic data
-- **Express.js backend skeleton** ready to run
-- Dark theme, collapsible endpoints, one-click copy
-- History of recent generations
-- Fully responsive
+## Project Structure
 
----
-
-## 📁 Project Structure
 ```
 apiforge/
 ├── pages/
-│   ├── index.js          # Main UI
+│   ├── index.js          # UI — prompt input, tabs, output rendering
 │   ├── _app.js           # App wrapper
 │   └── api/
-│       └── generate.js   # Groq API route (backend)
+│       └── generate.js   # Server-side Groq API handler
 ├── styles/
 │   ├── globals.css
 │   └── anim.css
-├── .env.local            # Your API key (never commit this)
-├── .gitignore
 └── package.json
 ```
 
 ---
 
-## 🔑 Environment Variables
-| Variable | Required | Description |
-|----------|----------|-------------|
-| `GROQ_API_KEY` | ✅ Yes | From [console.groq.com](https://console.groq.com) |
+<div align="center">
 
----
+Built by **Yashpal Rana**  
 
-## 📄 License
-MIT — free to use, modify, and showcase in your portfolio.
+</div>
