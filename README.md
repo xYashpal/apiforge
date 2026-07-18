@@ -6,7 +6,7 @@
 
 **Describe any API in plain English. Get production-ready code in seconds.**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-5b21b6?style=for-the-badge)](https://your-app.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-5b21b6?style=for-the-badge)](https://apiforge-eta.vercel.app/)
 [![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js)](https://nextjs.org)
 [![Groq AI](https://img.shields.io/badge/Groq-LLaMA%203.3-orange?style=for-the-badge)](https://groq.com)
 [![Vercel](https://img.shields.io/badge/Deployed-Vercel-000?style=for-the-badge&logo=vercel)](https://vercel.com)
